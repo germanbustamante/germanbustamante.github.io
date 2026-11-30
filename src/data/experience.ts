@@ -1,5 +1,6 @@
 export interface ExperienceEntry {
   company: string;
+  companyKey?: string;
   logo?: string;
   roleKey: string;
   periodKey: string;
@@ -11,6 +12,19 @@ export interface ExperienceEntry {
 }
 
 export const experience: ExperienceEntry[] = [
+  {
+    company: "Confidential client (NDA)",
+    companyKey: "experience.freelance.company",
+    roleKey: "experience.freelance.role",
+    periodKey: "experience.freelance.period",
+    locationKey: "experience.freelance.location",
+    typeKey: "experience.freelance.type",
+    bulletKeys: [
+      "experience.freelance.bullet1",
+      "experience.freelance.bullet2",
+    ],
+    technologies: ["Kotlin", "Java", "SDK development"],
+  },
   {
     company: "ifeel",
     roleKey: "experience.ifeel.role",

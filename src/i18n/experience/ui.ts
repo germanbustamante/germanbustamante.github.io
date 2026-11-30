@@ -2,8 +2,18 @@ import { defaultLanguage as defaultLang } from "../home/ui";
 
 export const experienceTranslationKeys = {
   en: {
-    "experience.ifeel.role": "Android Architect",
-    "experience.ifeel.period": "Sept 2023 – Present",
+    "experience.freelance.company": "Confidential client (NDA)",
+    "experience.freelance.role": "Senior Android Developer (Architect)",
+    "experience.freelance.period": "Aug 2026 – Present",
+    "experience.freelance.location": "Remote, Spain",
+    "experience.freelance.type": "Freelance",
+    "experience.freelance.bullet1":
+      "Native Android SDK development (Kotlin/Java, multi-flavor builds) for a security/fintech client; details available on request within NDA limits",
+    "experience.freelance.bullet2":
+      "Responsible for the SDK's architecture and technical design decisions",
+
+    "experience.ifeel.role": "Senior Android Developer (Architect)",
+    "experience.ifeel.period": "Sept 2023 – July 2026",
     "experience.ifeel.location": "Remote, Spain",
     "experience.ifeel.type": "Full-time",
     "experience.ifeel.bullet1":
@@ -35,8 +45,18 @@ export const experienceTranslationKeys = {
       "Contributed to a large-scale commercial Android project in cross-functional Agile (Scrum) teams with Product, Design and Backend, through code reviews and pair programming",
   },
   es: {
-    "experience.ifeel.role": "Android Architect",
-    "experience.ifeel.period": "Sept 2023 – Presente",
+    "experience.freelance.company": "Cliente confidencial (NDA)",
+    "experience.freelance.role": "Senior Android Developer (Architect)",
+    "experience.freelance.period": "Ago 2026 – Presente",
+    "experience.freelance.location": "Remoto, España",
+    "experience.freelance.type": "Freelance",
+    "experience.freelance.bullet1":
+      "Desarrollo de un SDK nativo de Android (Kotlin/Java, builds multi-flavor) para un cliente de seguridad/fintech; más detalles bajo petición, dentro de los límites del NDA",
+    "experience.freelance.bullet2":
+      "Responsable de la arquitectura del SDK y de las decisiones de diseño técnico",
+
+    "experience.ifeel.role": "Senior Android Developer (Architect)",
+    "experience.ifeel.period": "Sept 2023 – Julio 2026",
     "experience.ifeel.location": "Remoto, España",
     "experience.ifeel.type": "Jornada completa",
     "experience.ifeel.bullet1":

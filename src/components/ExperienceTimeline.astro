@@ -38,7 +38,7 @@ const tExp = useExpTranslations(lang as "en" | "es");
               <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
                 <div>
                   <h3 class="text-xl font-bold text-zinc-900 dark:text-zinc-100">
-                    {entry.company}
+                    {entry.companyKey ? tExp(entry.companyKey) : entry.company}
                   </h3>
                   <p class="text-accent font-medium">
                     {tExp(entry.roleKey)}
