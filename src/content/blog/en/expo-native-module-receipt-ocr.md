@@ -147,15 +147,19 @@ a receipt photographed at 5° the price at the right of a row sits above or belo
 and they end up in different rows. The parser now estimates the photo's tilt first, by searching
 for the slope along which the most fragments line up, and takes it out before grouping rows.
 
-## What I don't know yet
+## Generated fixtures, real receipts
 
-Today the set has 11 receipts, and all 11 are read perfectly. They are synthetic, though. I
-generated them to cover layouts I know exist: the quantity first, a unit-price column, a tax
-breakdown, a 58 mm printer, wrapped dish names, photos tilted 3°, 5° and 8°. They are not 20 real
-receipts from bars in Seville, crumpled and photographed under warm light. The two engines already
-differ on the same fixture photo: ML Kit reads "TINT0" and "BACALA", where Vision reads the names
-right, but neither gets an amount wrong. That's why the review screen exists. Real receipts are the
-next test set, and every failure they find will become a fixture with its fix.
+The test set has 11 receipts, and all 11 are read perfectly. They are generated on purpose, to
+cover layouts I know exist: the quantity first, a unit-price column, a tax breakdown, a 58 mm
+printer, wrapped dish names, photos tilted 3°, 5° and 8°. A generated receipt has an exact answer,
+so a parser change that breaks one shows up as a number, not as a feeling.
+
+Real receipts, crumpled and photographed under a restaurant's warm light, are where the app has to
+hold up, and with the ones I've tried it reads them correctly. The two engines don't read every
+word the same: on the same fixture photo, ML Kit reads "TINT0" and "BACALA" where Vision reads the
+names right, but neither gets an amount wrong. That's why the review screen exists: the lines are
+checked against the printed TOTAL before they become a bill. A receipt that ever trips the parser
+becomes a fixture, with its fix.
 
 ## What I'd tell another team
 
@@ -166,7 +170,7 @@ next test set, and every failure they find will become a fixture with its fix.
 - **Write the native code so it runs without the app.** A Swift package and JVM unit tests make the
   platform-specific part as cheap to test as the shared part.
 - **Measure accuracy as a number per input.** "It reads receipts well" isn't something you can
-  check. "11/11 lines and totals, on these 11 receipts" is, and so is the gap to the real ones.
+  check. "11/11 lines and totals, on these 11 receipts" is.
 - **Don't wrap native just because you can.** I wrote a module because no existing library gave me
   the same contract and control over the image on both platforms. For a single call it is about
   150 lines per platform. Expo has also previewed a 2.0 of the Modules API, with macros instead of

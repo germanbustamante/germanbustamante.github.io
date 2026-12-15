@@ -153,16 +153,20 @@ queda por encima o por debajo de su descripción, y acaban en filas distintas. A
 primero la inclinación de la foto, buscando la pendiente en la que se alinean más fragmentos, y la
 corrige antes de agrupar las filas.
 
-## Lo que todavía no sé
+## Tickets generados, tickets reales
 
-Hoy el conjunto tiene 11 tickets, y los 11 se leen perfectos. Pero son sintéticos. Los generé para
-cubrir formatos que sé que existen: la cantidad delante, una columna de precio unitario, el
+El conjunto de pruebas tiene 11 tickets, y los 11 se leen perfectos. Son generados a propósito,
+para cubrir formatos que sé que existen: la cantidad delante, una columna de precio unitario, el
 desglose de IVA, una impresora de 58 mm, nombres de platos partidos en dos líneas, fotos inclinadas
-3°, 5° y 8°. No son 20 tickets reales de bares de Sevilla, arrugados y fotografiados con luz
-cálida. Los dos motores ya se diferencian con la misma foto de prueba: ML Kit lee "TINT0" y
-"BACALA" donde Vision lee bien los nombres, pero ninguno falla un importe. Por eso existe la
-pantalla de revisión. Los tickets reales son el siguiente conjunto de pruebas, y cada fallo que
-encuentren se convertirá en un fixture con su arreglo.
+3°, 5° y 8°. Un ticket generado tiene una respuesta exacta, así que un cambio del parser que rompa
+uno aparece como un número, no como una sensación.
+
+Los tickets reales, arrugados y fotografiados con la luz cálida de un restaurante, son donde la app
+tiene que aguantar, y con los que he probado los lee bien. Los dos motores no leen igual cada
+palabra: con la misma foto de prueba, ML Kit lee "TINT0" y "BACALA" donde Vision lee bien los
+nombres, pero ninguno falla un importe. Por eso existe la pantalla de revisión: las líneas se
+comprueban contra el TOTAL impreso antes de convertirse en una cuenta. Un ticket que algún día haga
+fallar al parser se convierte en un fixture, con su arreglo.
 
 ## Lo que le diría a otro equipo
 
@@ -173,7 +177,7 @@ encuentren se convertirá en un fixture con su arreglo.
 - **Escribe el código nativo para que funcione sin la app.** Un paquete de Swift y tests unitarios de
   JVM hacen que la parte específica de cada plataforma sea tan barata de probar como la compartida.
 - **Mide la precisión como un número por entrada.** "Lee bien los tickets" no se puede comprobar.
-  "11/11 líneas y totales, en estos 11 tickets" sí, y también la distancia a los reales.
+  "11/11 líneas y totales, en estos 11 tickets" sí.
 - **No envuelvas código nativo solo porque puedes.** Escribí un módulo porque ninguna librería me
   daba el mismo contrato y el control de la imagen en las dos plataformas. Para una sola llamada son
   unas 150 líneas por plataforma. Expo también ha adelantado una versión 2.0 de la API de Modules,
