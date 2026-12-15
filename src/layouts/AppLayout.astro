@@ -30,6 +30,18 @@ const {
 const lang = getLangFromUrl(Astro.url);
 const ogImageURL = new URL(ogImage.src, Astro.site).href;
 const canonicalURL = new URL(Astro.url).href;
+
+// Every page and post exists in both languages at the same path but for its language segment
+// (/en/… ↔ /es/…, /blog/en/… ↔ /blog/es/…), the same rule LanguageSwitcher follows. Search engines
+// only trust hreflang when each version lists all of them, itself included.
+const languages = ["en", "es"] as const;
+const hasTwin = Astro.url.pathname.includes(`/${lang}/`) && !Astro.url.pathname.endsWith("/404/");
+const alternates = hasTwin
+  ? languages.map((l) => ({
+      hreflang: l,
+      href: new URL(Astro.url.pathname.replace(`/${lang}/`, `/${l}/`), Astro.site).href,
+    }))
+  : [];
 const date = pubDate || lastmod || new Date();
 
 const jsonLd = {
@@ -79,6 +91,16 @@ const isArticle = Boolean(articleJsonLd);
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>{title || defaultMeta.title}</title>
     <link rel="canonical" href={canonicalURL} />
+    {
+      alternates.map(({ hreflang, href }) => (
+        <link rel="alternate" hreflang={hreflang} href={href} />
+      ))
+    }
+    {
+      alternates.length > 0 && (
+        <link rel="alternate" hreflang="x-default" href={alternates[0].href} />
+      )
+    }
     <meta name="title" content={title} />
     <meta name="description" content={description} />
     <meta property="og:type" content={isArticle ? "article" : "website"} />
