@@ -1,7 +1,7 @@
 ---
 title: "One API, Two OCR Engines: an Expo Module with ML Kit and Vision"
 description: "How TicketSplit reads a restaurant receipt on the phone: one TypeScript call, ML Kit in Kotlin, Vision in Swift, and the contract that makes both engines look the same to the app."
-pubDate: 2026-12-15
+pubDate: 2026-12-03
 hero: "~/assets/projects/ticketsplit_ios_review.png"
 heroAlt: "TicketSplit's review screen on iOS: the receipt photo, and below it every line Vision read, each with the text it came from"
 tags: ["React Native", "Expo", "Kotlin", "Swift", "ML Kit", "Vision"]

@@ -1,7 +1,7 @@
 ---
 title: "KMP en Producción, React Native de Principio a Fin: Qué Cambia"
 description: "Publico Fuelvo con Kotlin Multiplatform y he construido TicketSplit en React Native, los dos yo solo. Dónde pone cada uno la frontera nativa, qué comparte y cuándo elegiría cuál."
-pubDate: 2026-12-15
+pubDate: 2026-12-09
 hero: "~/assets/projects/ticketsplit_web_guest.png"
 heroAlt: "La página del invitado de TicketSplit en el navegador del móvil: las líneas de la cuenta, las que ha marcado este invitado y lo que le toca pagar"
 tags: ["React Native", "Kotlin Multiplatform", "Expo", "Arquitectura", "Mobile"]

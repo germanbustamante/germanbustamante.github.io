@@ -1,7 +1,7 @@
 ---
 title: "KMP in Production, React Native End to End: What Changes"
 description: "I ship Fuelvo with Kotlin Multiplatform and built TicketSplit in React Native, both on my own. Where each one puts the native boundary, what it shares, and when I'd choose which."
-pubDate: 2026-12-15
+pubDate: 2026-12-09
 hero: "~/assets/projects/ticketsplit_web_guest.png"
 heroAlt: "TicketSplit's guest page in a phone browser: the lines of the bill, the ones this guest ticked, and what they owe"
 tags: ["React Native", "Kotlin Multiplatform", "Expo", "Architecture", "Mobile"]
