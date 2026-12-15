@@ -43,6 +43,23 @@ export const projectTranslationKeys = {
     "project.fuelio.highlight7":
       "One set of design tokens defined in Kotlin and consumed by both Compose and SwiftUI, with a test that fails if the Swift side drifts",
 
+    // TicketSplit
+    "project.ticketsplit.name": "TicketSplit",
+    "project.ticketsplit.description":
+      "Split the restaurant bill at the table. The phone reads the receipt itself, with a native module of my own; friends scan a QR and tick what they had on a web page, with nothing to install, and the host watches it arrive live. React Native and Expo, with a NestJS and PostgreSQL backend. Open source, with builds for testers rather than a store release.",
+    "project.ticketsplit.highlight1":
+      "An Expo native module of my own: ML Kit in Kotlin and Vision in Swift behind one TypeScript API. The receipt is read offline and never leaves the phone, with tests in both languages",
+    "project.ticketsplit.highlight2":
+      "A shared table, live over Socket.IO: a lock so no one takes someone else's seat, and a version per table so a late message never undoes a newer one",
+    "project.ticketsplit.highlight3":
+      "One split in integer cents, shared by the app and the server as a package, and a zod contract that breaks the build when the API changes",
+    "project.ticketsplit.highlight4":
+      "The guest page comes from the same codebase with Expo Router web, with its download budget measured: friends install nothing",
+    "project.ticketsplit.highlight5":
+      "390+ tests: Jest with React Native Testing Library, the repository on real SQLite, server e2e against PostgreSQL with Testcontainers, and Maestro flows in CI on an Android emulator",
+    "project.ticketsplit.highlight6":
+      "8 ADRs, including the one not to publish it: after a competitor review, keeping it an open-source project was a decision made with data",
+
     // Ringtone Manager
     "project.ringtone.name": "Ringtone Manager",
     "project.ringtone.description":
@@ -110,6 +127,23 @@ export const projectTranslationKeys = {
       "9 ADRs y un pipeline de release con la versión como única fuente de verdad: build de Android firmado en GitHub Releases y Firebase App Distribution, y un archive de iOS que demuestra que la app empaqueta",
     "project.fuelio.highlight7":
       "Un único set de design tokens definido en Kotlin y consumido tanto por Compose como por SwiftUI, con un test que falla si el lado Swift se desvía",
+
+    // TicketSplit
+    "project.ticketsplit.name": "TicketSplit",
+    "project.ticketsplit.description":
+      "Divide la cuenta del restaurante en la mesa. El propio móvil lee el ticket, con un módulo nativo hecho por mí; los amigos escanean un QR y marcan lo suyo en una web, sin instalar nada, y quien paga lo ve llegar en directo. React Native y Expo, con un backend en NestJS y PostgreSQL. Open source, con builds para testers en lugar de publicarla en las tiendas.",
+    "project.ticketsplit.highlight1":
+      "Un módulo nativo de Expo hecho por mí: ML Kit en Kotlin y Vision en Swift detrás de una sola API en TypeScript. El ticket se lee sin conexión y no sale del móvil, con tests en los dos lenguajes",
+    "project.ticketsplit.highlight2":
+      "Una mesa compartida en directo con Socket.IO: un bloqueo para que nadie se quede con el sitio de otro, y una versión por mesa para que un mensaje atrasado nunca deshaga uno más nuevo",
+    "project.ticketsplit.highlight3":
+      "Un solo reparto en céntimos enteros, compartido como paquete entre la app y el servidor, y un contrato zod que rompe la compilación si la API cambia",
+    "project.ticketsplit.highlight4":
+      "La página del invitado sale de la misma base de código con Expo Router web, con lo que descarga medido: los amigos no instalan nada",
+    "project.ticketsplit.highlight5":
+      "Más de 390 tests: Jest con React Native Testing Library, el repositorio sobre SQLite real, e2e del servidor contra PostgreSQL con Testcontainers y flujos de Maestro en CI sobre un emulador Android",
+    "project.ticketsplit.highlight6":
+      "8 ADRs, también el de no publicarla: tras analizar la competencia, dejarla como proyecto open source fue una decisión tomada con datos",
 
     // Ringtone Manager
     "project.ringtone.name": "Ringtone Manager",
