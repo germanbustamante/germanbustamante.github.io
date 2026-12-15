@@ -2,8 +2,8 @@
 title: "Lo Que Sostiene una App React Native: Céntimos, Versiones y Tests Reales"
 description: "Seis prácticas que mantuvieron bien los números de TicketSplit en cada móvil de la mesa, cada una con el bug que evita: céntimos enteros, una verdad con versión, bases de datos reales y decisiones escritas."
 pubDate: 2026-12-15
-hero: "~/assets/projects/ticketsplit_android_table.png"
-heroAlt: "La mesa abierta de TicketSplit en Android: el QR que escanean los invitados y lo que deben Ana y Luis hasta ahora"
+hero: "~/assets/heros/react_native_practices_es.png"
+heroAlt: "La mesa de TicketSplit en Android, la página del invitado en la web y la mesa en iOS, junto a las prácticas del post: céntimos enteros, estado versionado, bordes validados, Testcontainers y ADRs"
 tags: ["React Native", "Arquitectura", "Testing", "TypeScript", "Buenas prácticas"]
 language: "es"
 project: "ticketsplit"

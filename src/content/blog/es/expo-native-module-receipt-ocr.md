@@ -2,8 +2,8 @@
 title: "Una API, Dos Motores de OCR: un Módulo de Expo con ML Kit y Vision"
 description: "Cómo TicketSplit lee el ticket del restaurante en el propio móvil: una llamada en TypeScript, ML Kit en Kotlin, Vision en Swift y el contrato que hace que la app no note la diferencia."
 pubDate: 2026-12-03
-hero: "~/assets/projects/ticketsplit_ios_review.png"
-heroAlt: "Pantalla de revisión de TicketSplit en iOS: la foto del ticket y, debajo, cada línea que ha leído Vision junto al texto del que sale"
+hero: "~/assets/heros/ticketsplit_ocr_es.png"
+heroAlt: "recognize(uri) pasa por ML Kit en Kotlin en Android o por Vision en Swift en iOS, y los dos devuelven TextLine[]; al lado, la pantalla de revisión de TicketSplit en iOS"
 tags: ["React Native", "Expo", "Kotlin", "Swift", "ML Kit", "Vision"]
 language: "es"
 project: "ticketsplit"
