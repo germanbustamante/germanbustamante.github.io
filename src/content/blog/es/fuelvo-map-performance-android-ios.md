@@ -2,8 +2,8 @@
 title: "Un Mapa de Precios Rápido en Android e iOS"
 description: "Cómo el mapa de Fuelvo pasó de una petición y vistas nuevas en cada movimiento de cámara a dibujos en caché y casi ninguna petición, en las dos plataformas, medido con Macrobenchmark."
 pubDate: 2026-10-21
-hero: "~/assets/projects/fuelvo_android_map.png"
-heroAlt: "Mapa de precios de Fuelvo en Android, con las gasolineras como pines de precio coloreados según lo barato que es cada una en su zona"
+hero: "~/assets/heros/fuelvo-map-performance-android-ios_es.png"
+heroAlt: "El mapa de Fuelvo en Android y su lista en iOS, junto a marcadores en caché, casi sin peticiones y Macrobenchmark"
 tags: ["Android", "iOS", "Kotlin Multiplatform", "Rendimiento", "Google Maps", "MapKit"]
 language: "es"
 project: "fuelvo"

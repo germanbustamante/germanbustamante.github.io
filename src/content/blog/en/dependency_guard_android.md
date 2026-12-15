@@ -2,8 +2,8 @@
 title: "Guard Your Release Classpath from Silent Dependency Changes"
 description: "How Dropbox's dependency-guard plugin snapshots your transitive dependency tree and turns invisible supply-chain changes into explicit, reviewable CI failures."
 pubDate: 2026-06-24
-hero: "~/assets/heros/android_dependency_transitive.png"
-heroAlt: "Android build tools"
+hero: "~/assets/heros/dependency_guard_android_en.png"
+heroAlt: "A CI failure because the release classpath changed, next to the baseline diff: okio bumped and a new transitive library added"
 tags: ["Android", "Gradle", "Dependencies", "CI", "Security"]
 language: "en"
 ---

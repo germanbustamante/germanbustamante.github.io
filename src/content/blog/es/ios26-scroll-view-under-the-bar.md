@@ -2,8 +2,8 @@
 title: "Los Chips Invisibles: un Bug de iOS 26 Arreglado con un Punto de Padding"
 description: "Los filtros de combustible de Fuelvo se podían tocar pero eran invisibles en la mayoría de arranques en iOS 26. El arreglo fue un punto de padding; encontrarlo exigió medir decenas de instalaciones."
 pubDate: 2026-10-16
-hero: "~/assets/projects/fuelvo_ios_list.png"
-heroAlt: "Lista de gasolineras de Fuelvo en iOS, con la fila de chips de combustible bajo el campo de búsqueda"
+hero: "~/assets/heros/ios26-scroll-view-under-the-bar_es.png"
+heroAlt: "El arreglo, .padding(.top, 1) en el ScrollView horizontal, sobre los chips de combustible invisibles, junto a la lista de Fuelvo en iOS"
 tags: ["iOS", "SwiftUI", "iOS 26", "Liquid Glass", "Depuración"]
 language: "es"
 project: "fuelvo"

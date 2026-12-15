@@ -2,8 +2,8 @@
 title: "Enforcing Clean Architecture con Module Graph Assertions"
 description: "Cómo convertir las reglas de dependencias de Clean Architecture de una convención en una restricción en tiempo de compilación usando el plugin de Gradle para aserciones del grafo de módulos."
 pubDate: 2026-06-12
-hero: "~/assets/heros/dependency_graph_modules.png" 
-heroAlt: "Grafo de arquitectura multi-módulo de Android"
+hero: "~/assets/heros/module_graph_assertions_android_es.png"
+heroAlt: ":app solo llega a :data a través de :bridgeDi; una dependencia directa de :app a :data rompe el build, por la regla :app -X> .*:data:.*"
 tags: ["Android", "Architecture", "Gradle", "CI", "Clean Architecture", "Multi-module"]
 language: "es"
 ---

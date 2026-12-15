@@ -2,8 +2,8 @@
 title: "Catch Missing Koin Dependencies Before Runtime"
 description: "How to use Koin's verify() API to statically check your DI graph at test time and eliminate entire classes of runtime crashes."
 pubDate: 2026-07-08
-hero: "~/assets/heros/koin_dependency.png"
-heroAlt: "Koin and Kotlin logos"
+hero: "~/assets/heros/koin_module_graph_verification_en.png"
+heroAlt: "appModule.verify() walks ViewModel to UseCase to Repository and fails the test because Repository has no definition"
 tags: ["Android", "Koin", "DI", "Testing", "Architecture"]
 language: "en"
 ---

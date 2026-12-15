@@ -2,8 +2,8 @@
 title: "Enforcing Clean Architecture with Module Graph Assertions"
 description: "How to turn your Clean Architecture dependency rules from a convention into a compile-time constraint using the module graph assertion Gradle plugin."
 pubDate: 2026-06-12
-hero: "~/assets/heros/dependency_graph_modules.png" 
-heroAlt: "Android multi-module architecture graph"
+hero: "~/assets/heros/module_graph_assertions_android_en.png"
+heroAlt: ":app reaches :data only through :bridgeDi; a direct :app to :data edge fails the build, by the rule :app -X> .*:data:.*"
 tags: ["Android", "Architecture", "Gradle", "CI", "Clean Architecture", "Multi-module"]
 language: "en"
 ---

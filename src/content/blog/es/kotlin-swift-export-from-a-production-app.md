@@ -2,8 +2,8 @@
 title: "La Swift Export de Kotlin, Vista desde una App en Producción"
 description: "La Swift export está en Alpha, en 2.4.20 ganó las clases sealed, y JetBrains quita la edición de Swift de su plugin de KMP. Qué significa para Fuelvo, que se publica sobre SKIE y KMP-NativeCoroutines."
 pubDate: 2026-10-28
-hero: "~/assets/projects/fuelvo_ios_detail.png"
-heroAlt: "Pantalla de detalle de una gasolinera de Fuelvo en iOS, una pantalla SwiftUI cuyo estado viene de un ViewModel de Kotlin compartido"
+hero: "~/assets/heros/kotlin-swift-export-from-a-production-app_es.png"
+heroAlt: "Kotlin llega a Swift hoy con SKIE y KMP-NativeCoroutines, o con Swift export, aún en Alpha; junto al detalle de una gasolinera de Fuelvo en iOS"
 tags: ["Kotlin Multiplatform", "Swift", "iOS", "SKIE", "Swift export"]
 language: "es"
 project: "fuelvo"

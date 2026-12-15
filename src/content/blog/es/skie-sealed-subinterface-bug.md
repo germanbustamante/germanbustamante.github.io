@@ -2,8 +2,8 @@
 title: "La Sub-Interfaz Sellada Que Rompió el Deep Linking en Silencio"
 description: "Un case de un enum de Swift quedó muerto sin ningún error de compilación. Cómo el mapeo sealed-a-enum de SKIE lo provocó, y el arreglo de una sola propiedad que mantiene la garantía intacta."
 pubDate: 2026-09-13
-hero: "~/assets/projects/fuelio_ios_detail.png"
-heroAlt: "Pantalla de detalle de una gasolinera en Fuelio para iOS, a la que se llega tocando una estación en la lista"
+hero: "~/assets/heros/skie-sealed-subinterface-bug_es.png"
+heroAlt: "Una sub-interfaz sealed se convierte en un case más del enum de Swift que genera SKIE, y el case gasStationDetails nunca se alcanza, sin error del compilador"
 tags: ["Kotlin Multiplatform", "SKIE", "Swift", "iOS", "Navegación"]
 language: "es"
 project: "fuelio"

@@ -2,8 +2,8 @@
 title: "Protege el classpath de release de cambios silenciosos en dependencias"
 description: "Cómo el plugin dependency-guard de Dropbox hace un snapshot de tu árbol de dependencias transitivas y convierte los cambios invisibles en fallos de CI explícitos y revisables."
 pubDate: 2026-06-24
-hero: "~/assets/heros/android_dependency_transitive.png"
-heroAlt: "Herramientas de build de Android"
+hero: "~/assets/heros/dependency_guard_android_es.png"
+heroAlt: "Un fallo de CI porque ha cambiado el classpath de release, junto al diff de la baseline: okio actualizado y una librería transitiva nueva"
 tags: ["Android", "Gradle", "Dependencies", "CI", "Security"]
 language: "es"
 ---

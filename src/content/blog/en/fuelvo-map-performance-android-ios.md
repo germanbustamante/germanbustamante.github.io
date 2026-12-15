@@ -2,8 +2,8 @@
 title: "Making a Fuel-Price Map Fast on Android and iOS"
 description: "How Fuelvo's map went from a request and a fresh set of views on every camera move to cached pictures and almost no requests, on both platforms, measured with Macrobenchmark."
 pubDate: 2026-10-21
-hero: "~/assets/projects/fuelvo_android_map.png"
-heroAlt: "Fuelvo's price map on Android, with stations shown as price pins coloured by how cheap they are for the area"
+hero: "~/assets/heros/fuelvo-map-performance-android-ios_en.png"
+heroAlt: "Fuelvo's map on Android and its station list on iOS, next to cached marker pictures, almost no requests and Macrobenchmark"
 tags: ["Android", "iOS", "Kotlin Multiplatform", "Performance", "Google Maps", "MapKit"]
 language: "en"
 project: "fuelvo"

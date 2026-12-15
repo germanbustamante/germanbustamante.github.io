@@ -2,8 +2,8 @@
 title: "Room 3.0: A New Era for Android Database Development"
 description: "Room 3.0 drops SupportSQLite, embraces coroutines-first design, and goes fully multiplatform. Here is what changes, why it matters, and how to start migrating."
 pubDate: 2026-05-07
-hero: "~/assets/heros/room_3_modernizing_android_database.png"
-heroAlt: "Room 3.0 database architecture with Kotlin Multiplatform targets"
+hero: "~/assets/heros/room_3_modernizing_android_database_en.png"
+heroAlt: "Room 3.0 drops SupportSQLite, goes coroutines first and multiplatform: one @Database for Android, iOS, JVM, JS and Wasm"
 tags: ["Android", "Room", "Kotlin", "KMP", "Database", "Jetpack"]
 language: "en"
 ---
