@@ -1,4 +1,6 @@
 ---
+import { getLangFromUrl } from "../i18n/home/utils";
+
 interface Props {
   title: string;
   description: string;
@@ -9,7 +11,7 @@ interface Props {
 
 const { title, description, pubDate, url, tags } = Astro.props;
 
-const fullDate = pubDate.toLocaleDateString("en", {
+const fullDate = pubDate.toLocaleDateString(getLangFromUrl(Astro.url), {
   year: "numeric",
   month: "long",
   day: "numeric",
