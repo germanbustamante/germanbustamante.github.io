@@ -10,7 +10,7 @@ export const homeTranslationKeys = {
   en: {
     // Meta
     "home.pageTitle":
-      "Germán Bustamante — Android Architect | iOS & Kotlin Multiplatform",
+      "Germán Bustamante — Android Architect | iOS, Kotlin Multiplatform & React Native",
     "home.pageDescription":
       "Android Architect with native iOS (SwiftUI) and Kotlin Multiplatform expertise, and full-stack experience. I design and modernize mobile architectures for production apps with 100K+ users.",
 
@@ -18,7 +18,7 @@ export const homeTranslationKeys = {
     "home.heroGreeting": "Hi, I'm",
     "home.heroName": "Germán Bustamante",
     "home.heroTitle": "Android Architect",
-    "home.heroSubtitle": "iOS & Kotlin Multiplatform · Full-stack experience",
+    "home.heroSubtitle": "iOS, Kotlin Multiplatform & React Native · Full-stack experience",
     "home.heroDescription":
       "I design and modernize the architecture of production mobile apps used by 100K+ people — multi-module Clean Architecture, Jetpack Compose migrations, and Kotlin Multiplatform with a fully native UI on each platform. I also built and run Fuelvo, my own app, live on Google Play and the App Store.",
     "home.heroCTA1": "View my work",
@@ -27,7 +27,7 @@ export const homeTranslationKeys = {
     // About
     "home.aboutMe": "About Me",
     "home.aboutParagraph":
-      "As an Android Architect, I've led the architectural modernization of two production apps: a modular Clean Architecture, the move from XML to Jetpack Compose, a testing strategy built from zero, and a CI/CD pipeline the team can trust. Beyond Android, I build native iOS apps with SwiftUI and share a Kotlin core between both platforms with Kotlin Multiplatform. That is how I built Fuelvo, a fuel-price app for Spain and France that I designed, shipped to both stores and run alone, from the apps to its Ktor backend and website. I've also worked across the stack: React Native and TypeScript, Next.js on the web, Java with Spring Boot, .NET and Kotlin with Ktor on the backend, and relational databases. I use Claude Code daily for agentic development, while architecture decisions, reviews and tests stay under my own judgment. I write about the decisions behind my work, including the ones that didn't go to plan.",
+      "As an Android Architect, I've led the architectural modernization of two production apps: a modular Clean Architecture, the move from XML to Jetpack Compose, a testing strategy built from zero, and a CI/CD pipeline the team can trust. Beyond Android, I build native iOS apps with SwiftUI and share a Kotlin core between both platforms with Kotlin Multiplatform. That is how I built Fuelvo, a fuel-price app for Spain and France that I designed, shipped to both stores and run alone, from the apps to its Ktor backend and website. In React Native I built TicketSplit end to end: an Expo app with its own native module in Kotlin and Swift, a web page for guests from the same code, and its NestJS backend. I've also worked across the stack: Next.js on the web, Java with Spring Boot, .NET and Kotlin with Ktor on the backend, and relational databases. I use Claude Code daily for agentic development, while architecture decisions, reviews and tests stay under my own judgment. I write about the decisions behind my work, including the ones that didn't go to plan.",
     "home.technologies": "Technologies I work with:",
 
     // Section Titles
@@ -70,7 +70,7 @@ export const homeTranslationKeys = {
   es: {
     // Meta
     "home.pageTitle":
-      "Germán Bustamante — Android Architect | iOS y Kotlin Multiplatform",
+      "Germán Bustamante — Android Architect | iOS, Kotlin Multiplatform y React Native",
     "home.pageDescription":
       "Android Architect con experiencia en iOS nativo (SwiftUI), Kotlin Multiplatform y desarrollo full-stack. Diseño y modernizo la arquitectura de apps móviles en producción con más de 100K usuarios.",
 
@@ -78,7 +78,7 @@ export const homeTranslationKeys = {
     "home.heroGreeting": "Hola, soy",
     "home.heroName": "Germán Bustamante",
     "home.heroTitle": "Android Architect",
-    "home.heroSubtitle": "iOS y Kotlin Multiplatform · Experiencia full-stack",
+    "home.heroSubtitle": "iOS, Kotlin Multiplatform y React Native · Experiencia full-stack",
     "home.heroDescription":
       "Diseño y modernizo la arquitectura de apps móviles en producción usadas por más de 100K personas — Clean Architecture multi-módulo, migraciones a Jetpack Compose y Kotlin Multiplatform con UI totalmente nativa en cada plataforma. Además, he creado y mantengo Fuelvo, mi propia app, publicada en Google Play y en la App Store.",
     "home.heroCTA1": "Ver mi trabajo",
@@ -87,7 +87,7 @@ export const homeTranslationKeys = {
     // About
     "home.aboutMe": "Sobre Mí",
     "home.aboutParagraph":
-      "Como Android Architect, he liderado la modernización arquitectónica de dos apps en producción: una Clean Architecture modular, el paso de XML a Jetpack Compose, una estrategia de testing construida desde cero y un pipeline de CI/CD en el que el equipo puede confiar. Más allá de Android, desarrollo apps iOS nativas con SwiftUI y comparto un núcleo en Kotlin entre ambas plataformas con Kotlin Multiplatform. Así he construido Fuelvo, una app de precios del combustible para España y Francia que he diseñado, publicado en las dos tiendas y mantengo yo solo, desde las apps hasta su backend en Ktor y su web. También he trabajado en todo el stack: React Native y TypeScript, Next.js en web, Java con Spring Boot, .NET y Kotlin con Ktor en backend, y bases de datos relacionales. Uso Claude Code a diario como herramienta de desarrollo agéntico, con las decisiones de arquitectura, las revisiones y los tests bajo mi criterio. Escribo sobre las decisiones detrás de mi trabajo, incluidas las que no salieron como esperaba.",
+      "Como Android Architect, he liderado la modernización arquitectónica de dos apps en producción: una Clean Architecture modular, el paso de XML a Jetpack Compose, una estrategia de testing construida desde cero y un pipeline de CI/CD en el que el equipo puede confiar. Más allá de Android, desarrollo apps iOS nativas con SwiftUI y comparto un núcleo en Kotlin entre ambas plataformas con Kotlin Multiplatform. Así he construido Fuelvo, una app de precios del combustible para España y Francia que he diseñado, publicado en las dos tiendas y mantengo yo solo, desde las apps hasta su backend en Ktor y su web. En React Native he construido TicketSplit de principio a fin: una app de Expo con su propio módulo nativo en Kotlin y Swift, una web para los invitados desde el mismo código y su backend en NestJS. También he trabajado en todo el stack: Next.js en web, Java con Spring Boot, .NET y Kotlin con Ktor en backend, y bases de datos relacionales. Uso Claude Code a diario como herramienta de desarrollo agéntico, con las decisiones de arquitectura, las revisiones y los tests bajo mi criterio. Escribo sobre las decisiones detrás de mi trabajo, incluidas las que no salieron como esperaba.",
     "home.technologies": "Tecnologías con las que trabajo:",
 
     // Section Titles

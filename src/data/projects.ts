@@ -3,6 +3,8 @@ import fuelioAndroid from "~/assets/projects/fuelio_android_list.png";
 import fuelioIos from "~/assets/projects/fuelio_ios_list.png";
 import fuelvoAndroid from "~/assets/projects/fuelvo_android_map.png";
 import fuelvoIos from "~/assets/projects/fuelvo_ios_list.png";
+import ticketsplitAndroid from "~/assets/projects/ticketsplit_android_table.png";
+import ticketsplitIos from "~/assets/projects/ticketsplit_ios_table.png";
 
 export interface Project {
   id: string;
@@ -98,6 +100,45 @@ export const projects: Project[] = [
       android: fuelioAndroid,
       ios: fuelioIos,
       alt: "Fuelio's gas station list screen on Android (Jetpack Compose) and iOS (SwiftUI)",
+    },
+  },
+  {
+    id: "ticketsplit",
+    nameKey: "project.ticketsplit.name",
+    descriptionKey: "project.ticketsplit.description",
+    highlightsKeys: [
+      "project.ticketsplit.highlight1",
+      "project.ticketsplit.highlight2",
+      "project.ticketsplit.highlight3",
+      "project.ticketsplit.highlight4",
+      "project.ticketsplit.highlight5",
+      "project.ticketsplit.highlight6",
+    ],
+    technologies: [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Expo Modules (Kotlin + Swift)",
+      "ML Kit",
+      "Vision",
+      "Expo Router (web)",
+      "Zustand",
+      "SQLite + Drizzle",
+      "NestJS",
+      "Socket.IO",
+      "PostgreSQL",
+      "zod",
+      "Jest + RNTL",
+      "Maestro",
+      "Testcontainers",
+    ],
+    githubUrl: "https://github.com/germanbustamante/ticketsplit",
+    status: "open-source",
+    featured: true,
+    screenshots: {
+      android: ticketsplitAndroid,
+      ios: ticketsplitIos,
+      alt: "TicketSplit's open table on Android and iOS: the QR guests scan, and what each of them has ticked so far",
     },
   },
   {

@@ -39,6 +39,15 @@
     { "text": "XCFramework / SPM export", "logo": "mdi:apple" },
     { "text": "Compose Multiplatform", "logo": "mdi:cellphone-link" }
   ],
+  "React Native": [
+    { "text": "React Native (New Architecture)", "logo": "mdi:react" },
+    { "text": "Expo (development builds, prebuild)", "logo": "mdi:cellphone-link" },
+    { "text": "Expo Modules API (Kotlin + Swift)", "logo": "mdi:puzzle" },
+    { "text": "Expo Router web", "logo": "mdi:web" },
+    { "text": "Zustand", "logo": "mdi:state-machine" },
+    { "text": "SQLite + Drizzle", "logo": "mdi:database" },
+    { "text": "Jest + React Native Testing Library", "logo": "mdi:test-tube" }
+  ],
   "Architecture": [
     { "text": "Multi-module Clean Architecture", "logo": "mdi:layers-outline" },
     { "text": "MVVM / MVI", "logo": "mdi:view-dashboard" },
@@ -72,11 +81,12 @@
     { "text": "New Relic", "logo": "mdi:chart-line" }
   ],
   "Full-stack": [
-    { "text": "React Native", "logo": "mdi:react" },
     { "text": "Next.js", "logo": "mdi:react" },
     { "text": "Spring Boot", "logo": "mdi:leaf" },
     { "text": ".NET", "logo": "mdi:dot-net" },
     { "text": "Ktor (server)", "logo": "mdi:server" },
+    { "text": "NestJS", "logo": "mdi:server" },
+    { "text": "Socket.IO", "logo": "mdi:access-point" },
     { "text": "Relational databases", "logo": "mdi:database-outline" },
     { "text": "Firebase / Firestore", "logo": "mdi:firebase" },
     { "text": "WebSocket (ActionCable)", "logo": "mdi:lan-connect" },
