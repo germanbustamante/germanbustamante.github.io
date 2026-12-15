@@ -1,7 +1,7 @@
 ---
 title: "What Holds a React Native App Together: Cents, Versions, Real Tests"
 description: "Six practices that kept TicketSplit's numbers right on every phone at the table, each with the bug it prevents: integer cents, one versioned truth, real databases in tests and written decisions."
-pubDate: 2026-12-30
+pubDate: 2026-12-15
 hero: "~/assets/projects/ticketsplit_android_table.png"
 heroAlt: "TicketSplit's open table on Android: the QR guests scan, and what Ana and Luis owe so far"
 tags: ["React Native", "Architecture", "Testing", "TypeScript", "Best practices"]
