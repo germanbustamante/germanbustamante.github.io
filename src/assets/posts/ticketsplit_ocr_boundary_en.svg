@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img">
+<title>How a photo becomes the lines of a bill: one TypeScript call, two native engines, one contract back</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A1A1AA"/></marker><marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E8590C"/></marker></defs>
+<rect x="0" y="0" width="960" height="430" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="250" height="398" rx="12" fill="#F4F4F5"/>
+<rect x="694" y="16" width="250" height="398" rx="12" fill="#F4F4F5"/>
+<text x="141" y="42" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#71717A" text-anchor="middle">TypeScript (shared)</text>
+<text x="819" y="42" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#71717A" text-anchor="middle">TypeScript (shared)</text>
+<text x="480" y="42" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#71717A" text-anchor="middle">Native (per platform)</text>
+<line x1="280" y1="56" x2="280" y2="400" stroke="#E8590C" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="680" y1="56" x2="680" y2="400" stroke="#E8590C" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="480" y="410" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E8590C" text-anchor="middle">JS ↔ native: the Expo Modules API</text>
+<rect x="30" y="110" width="222" height="58" rx="10" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+<text x="141.0" y="134.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18181B" text-anchor="middle">Review screen</text>
+<text x="141.0" y="153.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">the photo the user picked</text>
+<rect x="30" y="230" width="222" height="58" rx="10" fill="#FFFFFF" stroke="#E8590C" stroke-width="1.5"/>
+<text x="141.0" y="254.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="500" fill="#18181B" text-anchor="middle">recognize(uri)</text>
+<text x="141.0" y="273.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">modules/receipt-ocr/src/index.ts</text>
+<line x1="141" y1="168" x2="141" y2="226" stroke="#A1A1AA" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="330" y="70" width="300" height="120" rx="10" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+<text x="480.0" y="106.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18181B" text-anchor="middle">Android · Kotlin</text>
+<text x="480.0" y="125.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">EXIF upright, long side ≤ 2048 px</text>
+<text x="480.0" y="144.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">ML Kit, bundled Latin model</text>
+<text x="480.0" y="163.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">pixel boxes → clipped → 0..1</text>
+<rect x="330" y="240" width="300" height="120" rx="10" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+<text x="480.0" y="276.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18181B" text-anchor="middle">iOS · Swift</text>
+<text x="480.0" y="295.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">ImageIO upright, long side ≤ 4096 px</text>
+<text x="480.0" y="314.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">Vision .accurate, es-ES + en-US</text>
+<text x="480.0" y="333.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">bottom-left origin → top-left</text>
+<line x1="252" y1="250" x2="326" y2="140" stroke="#E8590C" stroke-width="1.8" marker-end="url(#arrowAccent)"/>
+<line x1="252" y1="268" x2="326" y2="300" stroke="#E8590C" stroke-width="1.8" marker-end="url(#arrowAccent)"/>
+<rect x="708" y="70" width="222" height="80" rx="10" fill="#FFFFFF" stroke="#E8590C" stroke-width="1.5"/>
+<text x="819.0" y="96.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="500" fill="#18181B" text-anchor="middle">TextLine[]</text>
+<text x="819.0" y="115.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">{ text, x, y, width, height }</text>
+<text x="819.0" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">0..1, origin top-left</text>
+<rect x="708" y="196" width="222" height="58" rx="10" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+<text x="819.0" y="220.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="500" fill="#18181B" text-anchor="middle">parseReceipt</text>
+<text x="819.0" y="239.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">deskew · rows · quantities · TOTAL</text>
+<rect x="708" y="300" width="222" height="58" rx="10" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+<text x="819.0" y="324.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#18181B" text-anchor="middle">Lines to review</text>
+<text x="819.0" y="343.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525B" text-anchor="middle">their sum against the printed TOTAL</text>
+<line x1="630" y1="130" x2="704" y2="112" stroke="#E8590C" stroke-width="1.8" marker-end="url(#arrowAccent)"/>
+<line x1="630" y1="300" x2="704" y2="132" stroke="#E8590C" stroke-width="1.8" marker-end="url(#arrowAccent)"/>
+<line x1="819" y1="150" x2="819" y2="192" stroke="#A1A1AA" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="819" y1="254" x2="819" y2="296" stroke="#A1A1AA" stroke-width="1.8" marker-end="url(#arrow)"/>
+</svg>
