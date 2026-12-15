@@ -95,9 +95,7 @@ export async function GET(context: APIContext) {
 }
 
 export async function getStaticPaths() {
-  // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment
   const posts = await getCollection("blog");
-  // eslint-disable-next-line @typescript-eslint/no-unsafe-call, @typescript-eslint/no-unsafe-member-access, @typescript-eslint/no-unsafe-return
   return posts.map(
     (post: {
       slug: string;
@@ -113,7 +111,7 @@ export async function getStaticPaths() {
       const actualSlug = slugParts.join("/");
 
       return {
-        params: { slug: actualSlug },
+        params: { lang: language, slug: actualSlug },
         props: {
           title: post.data.title,
           pubDate: post.data.updatedDate ?? post.data.pubDate,
