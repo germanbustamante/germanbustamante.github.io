@@ -147,8 +147,8 @@ TicketSplit has 8 ADRs across its two repositories. They cover:
 - live claims over Socket.IO
 - the one that changed the project's direction: builds for testers, not a store release
 
-A second look at the market found the main feature already shipped by others, so the app has builds
-for testers, and the roadmap names the numbers that would reopen the decision.
+A second look at the market found the main feature already shipped by others, so the app is getting builds
+for testers instead, and the roadmap names the numbers that would reopen the decision.
 
 Each change is a ticket with a branch, and each commit body says *why*, not what. The repository's
 rules require the app's lint, types and tests to pass before anything reaches `main`. None of this

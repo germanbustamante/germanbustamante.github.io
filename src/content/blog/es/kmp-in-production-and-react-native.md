@@ -21,7 +21,7 @@ ADRs y tests en CI.
 
 No voy a repetir la tabla habitual de ventajas e inconvenientes. Esto es lo que cambió de verdad en
 mi día a día, y antes, una cosa que conviene dejar clara: Fuelvo tiene usuarios reales en las dos
-tiendas, mientras que TicketSplit es un proyecto open source con builds para testers. Así que la
+tiendas, mientras que TicketSplit es un proyecto open source con builds para testers en camino. Así que la
 mitad de React Native va de construir la app entera, no de años manteniéndola. Versiones: Expo
 SDK 58 con React Native 0.88, y Kotlin 2.x con Compose y SwiftUI, en diciembre de 2026.
 

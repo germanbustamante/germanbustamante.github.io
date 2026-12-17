@@ -152,7 +152,7 @@ TicketSplit tiene 8 ADRs entre sus dos repositorios. Cubren:
 - la que cambió el rumbo del proyecto: builds para testers, no publicarla en las tiendas
 
 Un segundo análisis del mercado encontró la funcionalidad principal ya publicada por otros, así que
-la app tiene builds para testers, y el roadmap apunta las cifras que reabrirían la decisión.
+la app tendrá builds para testers en su lugar, y el roadmap apunta las cifras que reabrirían la decisión.
 
 Cada cambio es un ticket con su rama, y el cuerpo de cada commit dice el *porqué*, no el qué. Las
 reglas del repositorio exigen que el lint, los tipos y los tests de la app pasen antes de que nada

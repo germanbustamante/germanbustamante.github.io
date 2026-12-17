@@ -46,7 +46,7 @@ export const projectTranslationKeys = {
     // TicketSplit
     "project.ticketsplit.name": "TicketSplit",
     "project.ticketsplit.description":
-      "Split the restaurant bill at the table. The phone reads the receipt itself, with a native module of my own; friends scan a QR and tick what they had on a web page, with nothing to install, and the host watches it arrive live. React Native and Expo, with a NestJS and PostgreSQL backend. Open source, with builds for testers rather than a store release.",
+      "Split the restaurant bill at the table. The phone reads the receipt itself, with a native module of my own; friends scan a QR and tick what they had on a web page, with nothing to install, and the host watches it arrive live. React Native and Expo, with a NestJS and PostgreSQL backend. Open source, with builds for testers on the way rather than a store release.",
     "project.ticketsplit.highlight1":
       "An Expo native module of my own: ML Kit in Kotlin and Vision in Swift behind one TypeScript API. The receipt is read offline and never leaves the phone, with tests in both languages",
     "project.ticketsplit.highlight2":
@@ -131,7 +131,7 @@ export const projectTranslationKeys = {
     // TicketSplit
     "project.ticketsplit.name": "TicketSplit",
     "project.ticketsplit.description":
-      "Divide la cuenta del restaurante en la mesa. El propio móvil lee el ticket, con un módulo nativo hecho por mí; los amigos escanean un QR y marcan lo suyo en una web, sin instalar nada, y quien paga lo ve llegar en directo. React Native y Expo, con un backend en NestJS y PostgreSQL. Open source, con builds para testers en lugar de publicarla en las tiendas.",
+      "Divide la cuenta del restaurante en la mesa. El propio móvil lee el ticket, con un módulo nativo hecho por mí; los amigos escanean un QR y marcan lo suyo en una web, sin instalar nada, y quien paga lo ve llegar en directo. React Native y Expo, con un backend en NestJS y PostgreSQL. Open source, con builds para testers en camino en lugar de publicarla en las tiendas.",
     "project.ticketsplit.highlight1":
       "Un módulo nativo de Expo hecho por mí: ML Kit en Kotlin y Vision en Swift detrás de una sola API en TypeScript. El ticket se lee sin conexión y no sale del móvil, con tests en los dos lenguajes",
     "project.ticketsplit.highlight2":

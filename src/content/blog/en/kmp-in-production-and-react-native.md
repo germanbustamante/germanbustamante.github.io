@@ -20,7 +20,7 @@ built both alone, with the same habits: tickets, ADRs, tests in CI.
 
 I won't repeat the usual table of pros and cons. This is what actually changed in my day-to-day,
 and one thing to be clear about first: Fuelvo has real users in both stores, while TicketSplit is
-an open-source project with builds for testers. So the React Native half is about building the
+an open-source project with builds for testers on the way. So the React Native half is about building the
 whole app, not about years of running it. Versions: Expo SDK 58 with React Native 0.88, and
 Kotlin 2.x with Compose and SwiftUI, in December 2026.
 
