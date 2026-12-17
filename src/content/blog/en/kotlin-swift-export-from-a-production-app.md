@@ -1,6 +1,6 @@
 ---
 title: "Kotlin's Swift Export, Seen from an App in Production"
-description: "Swift export is in Alpha, it gained sealed classes in 2.4.20, and JetBrains is dropping Swift editing from its KMP plugin. What that means for Fuelvo, which ships on SKIE and KMP-NativeCoroutines."
+description: "Swift export reached Beta in 2.5.0, it gained sealed classes in 2.4.20, and JetBrains is dropping Swift editing from its KMP plugin. What that means for Fuelvo, which ships on SKIE and KMP-NativeCoroutines."
 pubDate: 2026-10-28
 hero: "~/assets/heros/kotlin-swift-export-from-a-production-app_en.png"
 heroAlt: "Kotlin reaches Swift through SKIE and KMP-NativeCoroutines today, or through Swift export, still in Alpha; next to Fuelvo's station detail on iOS"
@@ -15,6 +15,9 @@ There's been a lot of news on the Kotlin and Swift side of Kotlin Multiplatform 
 Most write-ups cover it from a sample project. This one covers it from
 [Fuelvo](https://fuelvo.app), a KMP app with a native SwiftUI interface that's live on the App
 Store, and asks a practical question: can I drop the interop libraries the app depends on today?
+
+> **Update, December 17, 2026:** Kotlin 2.5.0 promoted Swift export to Beta. The text below is
+> as published in October; [what that changes for Fuelvo](#update-december-2026) is at the end.
 
 ## The news, in order
 
@@ -110,3 +113,24 @@ The direction is clear: Kotlin's Swift interop is moving into the compiler, and 
 are focusing on Kotlin while Swift stays in Xcode. For an app in production, getting ready means
 keeping the interop in a few places and avoiding new dependencies on the Objective-C exporter's
 quirks, rather than migrating early.
+
+## Update, December 2026
+
+Kotlin 2.5.0, released on December 2, promoted Swift export to Beta. It also moves the
+configuration into a new Gradle DSL (`kotlin { export { swift { } } }`) and can generate a SwiftPM
+package ([What's new in 2.5.0](https://kotlinlang.org/docs/whatsnew25.html)).
+
+That meets the condition I set above for the branch experiment. It doesn't change the decision for
+production:
+
+- **The blocker is still open.** The current documentation doesn't say whether a class that
+  extends another library's base class can be exported, which is what Fuelvo's ViewModels do with
+  KMP-ObservableViewModel's `ViewModel`, or who would clear `viewModelScope`. That has to be
+  answered by the build, not by the changelog.
+- **The bar for production moves to Stable.** Beta can still change between releases, and the
+  switch means moving Kotlin and the three interop libraries off their 2.4.0 builds at once. For
+  an app people use every day, I'd rather make that move once.
+- **What makes the switch safe is the tests.** The shared logic is covered in `commonTest` and
+  doesn't change; the risk sits at the Swift boundary. That's where the compiler (exhaustive
+  `switch`es over sealed types), the XCUITests and the smoke tests on the release builds come in.
+  If they stay green, the switch is done.
